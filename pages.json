@@ -1,0 +1,14 @@
+[
+  {"id": "js-quotes", "kind": "JavaScript page", "url": "https://quotes.toscrape.com/js/", "fact": "The world as we have created it"},
+  {"id": "arxiv-pdf", "kind": "PDF", "url": "https://arxiv.org/pdf/1706.03762", "fact": "Scaled Dot-Product Attention"},
+  {"id": "irs-w9-pdf", "kind": "PDF", "url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf", "fact": "Taxpayer Identification Number"},
+  {"id": "stackoverflow", "kind": "Site that refuses scripts", "url": "https://stackoverflow.com/questions/231767/what-does-the-yield-keyword-do-in-python", "fact": "iterable"},
+  {"id": "npm", "kind": "Site that refuses scripts", "url": "https://www.npmjs.com/package/express", "fact": "minimalist web framework"},
+  {"id": "react-docs", "kind": "Documentation", "url": "https://react.dev/reference/react/useState", "fact": "useState is a React Hook"},
+  {"id": "python-docs", "kind": "Documentation", "url": "https://docs.python.org/3/library/pathlib.html", "fact": "Object-oriented filesystem paths"},
+  {"id": "sqlite-docs", "kind": "Documentation", "url": "https://www.sqlite.org/whentouse.html", "fact": "Situations Where SQLite Works Well"},
+  {"id": "mdn", "kind": "Documentation", "url": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API", "fact": "XMLHttpRequest"},
+  {"id": "wikipedia", "kind": "Article", "url": "https://en.wikipedia.org/wiki/Markdown", "fact": "John Gruber"},
+  {"id": "rfc", "kind": "Plain text", "url": "https://www.rfc-editor.org/rfc/rfc9110.txt", "fact": "HTTP Semantics"},
+  {"id": "github-readme", "kind": "Repository", "url": "https://github.com/open-webui/open-webui", "fact": "Ollama"}
+]

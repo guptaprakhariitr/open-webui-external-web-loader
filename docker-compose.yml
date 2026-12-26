@@ -1,0 +1,13 @@
+# Open WebUI with an external web loader. Copy .env.example to .env first, then: docker compose up -d
+services:
+  open-webui:
+    image: ghcr.io/open-webui/open-webui:main
+    ports: ["127.0.0.1:3000:8080"]
+    volumes: ["open-webui:/app/backend/data"]
+    environment:
+      WEB_LOADER_ENGINE: external
+      EXTERNAL_WEB_LOADER_URL: ${EXTERNAL_WEB_LOADER_URL}
+      EXTERNAL_WEB_LOADER_API_KEY: ${EXTERNAL_WEB_LOADER_API_KEY}
+    restart: unless-stopped
+volumes:
+  open-webui: {}
