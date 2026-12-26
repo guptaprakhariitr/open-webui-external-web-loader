@@ -52,11 +52,11 @@ python3 check_loader.py --plain                              # baseline: a plain
 | IRS form W-9 | PDF | found, among PDF bytes | found |
 | Stack Overflow question | refuses scripts | missing (403) | found |
 | npm package page | refuses scripts | missing (403) | found |
-| MDN Fetch API | docs | found | **missing** |
+| MDN Fetch API | docs | found | found |
 | 6 other pages: React, Python and SQLite docs, Wikipedia, an RFC, a GitHub repo | docs, text | found on all 6 | found on all 6 |
-| **Total** | | **8 of 12** | **11 of 12** |
+| **Total** | | **8 of 12** | **12 of 12** |
 
-The miss is a bug in our reader: it lost the first paragraph of the MDN page. A fix is on its way. All result files are in `results/`.
+The first run of this check gave Citrel Reader 11 of 12: our reader lost the first paragraph of the MDN page. We fixed that the same day and ran it again. Both result files are in `results/`.
 
 If you read mostly docs and articles, the built-in loader is enough, and it is free. Twelve pages is a small test.
 

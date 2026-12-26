@@ -1,0 +1,127 @@
+{
+ "date": "2026-12-26",
+ "loader": "https://reader.citrel.ai/v1/loader",
+ "found": 12,
+ "pages": [
+  {
+   "id": "js-quotes",
+   "kind": "JavaScript page",
+   "url": "https://quotes.toscrape.com/js/",
+   "fact": "The world as we have created it",
+   "found": true,
+   "characters": 1100,
+   "seconds": 3.9,
+   "note": ""
+  },
+  {
+   "id": "arxiv-pdf",
+   "kind": "PDF",
+   "url": "https://arxiv.org/pdf/1706.03762",
+   "fact": "Scaled Dot-Product Attention",
+   "found": true,
+   "characters": 39850,
+   "seconds": 2.9,
+   "note": ""
+  },
+  {
+   "id": "irs-w9-pdf",
+   "kind": "PDF",
+   "url": "https://www.irs.gov/pub/irs-pdf/fw9.pdf",
+   "fact": "Taxpayer Identification Number",
+   "found": true,
+   "characters": 37777,
+   "seconds": 4.5,
+   "note": ""
+  },
+  {
+   "id": "stackoverflow",
+   "kind": "Site that refuses scripts",
+   "url": "https://stackoverflow.com/questions/231767/what-does-the-yield-keyword-do-in-python",
+   "fact": "iterable",
+   "found": true,
+   "characters": 41717,
+   "seconds": 0.9,
+   "note": ""
+  },
+  {
+   "id": "npm",
+   "kind": "Site that refuses scripts",
+   "url": "https://www.npmjs.com/package/express",
+   "fact": "minimalist web framework",
+   "found": true,
+   "characters": 11038,
+   "seconds": 0.7,
+   "note": ""
+  },
+  {
+   "id": "react-docs",
+   "kind": "Documentation",
+   "url": "https://react.dev/reference/react/useState",
+   "fact": "useState is a React Hook",
+   "found": true,
+   "characters": 26030,
+   "seconds": 1.6,
+   "note": ""
+  },
+  {
+   "id": "python-docs",
+   "kind": "Documentation",
+   "url": "https://docs.python.org/3/library/pathlib.html",
+   "fact": "Object-oriented filesystem paths",
+   "found": true,
+   "characters": 71973,
+   "seconds": 1.9,
+   "note": ""
+  },
+  {
+   "id": "sqlite-docs",
+   "kind": "Documentation",
+   "url": "https://www.sqlite.org/whentouse.html",
+   "fact": "Situations Where SQLite Works Well",
+   "found": true,
+   "characters": 13917,
+   "seconds": 0.9,
+   "note": ""
+  },
+  {
+   "id": "mdn",
+   "kind": "Documentation",
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API",
+   "fact": "XMLHttpRequest",
+   "found": true,
+   "characters": 5652,
+   "seconds": 0.8,
+   "note": ""
+  },
+  {
+   "id": "wikipedia",
+   "kind": "Article",
+   "url": "https://en.wikipedia.org/wiki/Markdown",
+   "fact": "John Gruber",
+   "found": true,
+   "characters": 42455,
+   "seconds": 1.3,
+   "note": ""
+  },
+  {
+   "id": "rfc",
+   "kind": "Plain text",
+   "url": "https://www.rfc-editor.org/rfc/rfc9110.txt",
+   "fact": "HTTP Semantics",
+   "found": true,
+   "characters": 499987,
+   "seconds": 1.4,
+   "note": ""
+  },
+  {
+   "id": "github-readme",
+   "kind": "Repository",
+   "url": "https://github.com/open-webui/open-webui",
+   "fact": "Ollama",
+   "found": true,
+   "characters": 10415,
+   "seconds": 1.5,
+   "note": ""
+  }
+ ]
+}
